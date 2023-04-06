@@ -1,1 +1,0 @@
-He's a transfer student from HCC Houston, Texas, which has a campus in Vietnam. He's not a shoe collector, but I'm interested in the brands Nike and Adidas especially running shoes. He's currently studying CIS in Alabama and is expected to graduate in May 2023.
