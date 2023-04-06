@@ -1,11 +1,11 @@
-## What we have done so far:
+## What we have done so far 👍 
 
 - got our CRUD working
 - switched over to the correct DB
 - set up dummy login page
 - extremely functional C
 
-## What we plan to do in sprint 2:
+## What we plan to do in sprint2 👍 
 
 - style the app (CSS in EJS)
 - show our mongodb page being functional during a future SPRINT review
