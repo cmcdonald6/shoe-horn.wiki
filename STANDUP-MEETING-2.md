@@ -1,5 +1,5 @@
-## Scrum master notes
 ## Sprint 02 Standup
+# Scrum master notes
 - Minimal taps to use/enter a shoe into your "closet"
 - Feedback upon submit (just have it show up, or send a message)
 - Barrycumbie/crispy-sniffle-romeo is a repo that has notes etc on standups 
