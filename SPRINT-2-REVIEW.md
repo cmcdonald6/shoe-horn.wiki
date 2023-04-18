@@ -14,3 +14,7 @@
 - potentially set up a meeting (in-person or remote) to work on the project concurrently (cody 🧍‍♂️ thinks this would be a good idea)
 - **BOOTSTRAP** 🥾🥾🥾🥾
 - review [javascriptbook](https://javascriptbook.com) for ideas
+- look at other projects for updated 
+- add total value of collection
+- make **Your closet** and **Delete Shoes** into one list
+- attempt to figure out OAuth
