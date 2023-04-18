@@ -9,5 +9,6 @@
 - expand crud operations
 - give it a makeover (**stylesheet**)
 - finish up fullstack+
-- catch up on anything else we did not quite accomplish during sprint 2 (functional login page)
+- catch up on anything else we did not quite accomplish during sprint 2 (functional login page, etc.)
+- review notes on the [SPRINT 2 STANDUP MEETING](https://github.com/cmcdonald6/shoe-horn/wiki/SPRINT-2-STANDUP-MEETING) wiki page
 - finish up everything in the _to-do_ section of our project board, and consider a few _pending_ issues (pictures, etc.)
