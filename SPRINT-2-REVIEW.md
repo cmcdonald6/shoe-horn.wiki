@@ -18,4 +18,4 @@
 - add total value of collection
 - make **Your closet** and **Delete Shoes** into one list
 - attempt to figure out and implement OAuth
-- **PREPARE FOR FINAL PRESENTATION** [Tuesday May 2nd 3:30p-4:45p](https://github.com/barrycumbie/crispy-sniffle-romeo/wiki/Pres-Guidelines-Take-Two-(harden))
+- **PREPARE FOR FINAL PRESENTATION** Tuesday May 2nd 3:30p-4:45p [click here for full details](https://github.com/barrycumbie/crispy-sniffle-romeo/wiki/Pres-Guidelines-Take-Two-(harden))
