@@ -2,8 +2,7 @@
 
 - expanded our readme and other documentation
 - added a "meet the team" wiki page
-- got rid of duplicate file
-- 
+- cleaned up repo (destroyed duplicate ejs file) 💥😲 
 
 # What we plan to do during Sprint 3 🏃🏃🏃
 - expand crud operations
@@ -14,3 +13,4 @@
 - finish up everything in the _to-do_ section of our project board, and consider a few _pending_ issues (pictures, etc.)
 - potentially set up a meeting (in-person or remote) to work on the project concurrently.
 - **BOOTSTRAP** 🥾🥾🥾🥾
+- review [javascriptbook](https://javascriptbook.com) for ideas
