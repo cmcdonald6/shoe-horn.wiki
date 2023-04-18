@@ -17,4 +17,4 @@
 - look at other projects for updated 
 - add total value of collection
 - make **Your closet** and **Delete Shoes** into one list
-- attempt to figure out OAuth
+- attempt to figure out and implement OAuth
