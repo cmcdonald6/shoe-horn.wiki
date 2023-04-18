@@ -1,10 +1,10 @@
-# What we have done between sprints 1 and 2 🏃🏃
+# What we have done between SPRINTS 1 and 2 🏃🏃
 
 - expanded our readme and other documentation
 - added a "meet the team" wiki page
 - cleaned up repo (destroyed duplicate ejs file) 💥😲 
 
-# What we plan to do during Sprint 3 🏃🏃🏃
+# What we plan to do during SPRINT 3 🏃🏃🏃
 - expand crud operations
 - give it a makeover (**stylesheet**)
 - finish up fullstack+
