@@ -13,3 +13,4 @@
 - review notes on the [SPRINT 2 STANDUP MEETING](https://github.com/cmcdonald6/shoe-horn/wiki/SPRINT-2-STANDUP-MEETING) wiki page
 - finish up everything in the _to-do_ section of our project board, and consider a few _pending_ issues (pictures, etc.)
 - potentially set up a meeting (in-person or remote) to work on the project concurrently.
+- **BOOTSTRAP** 🥾🥾🥾🥾
