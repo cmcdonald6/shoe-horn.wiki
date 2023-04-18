@@ -1,0 +1,13 @@
+# What we have done between sprints 1 and 2 🏃🏃
+
+- expanded our readme and other documentation
+- added a "meet the team" wiki page
+- got rid of duplicate file
+- 
+
+# What we plan to do during Sprint 3 🏃🏃🏃
+- expand crud operations
+- give it a makeover (**stylesheet**)
+- finish up fullstack+
+- catch up on anything else we did not quite accomplish during sprint 2 (functional login page)
+- finish up everything in the _to-do_ section of our project board, and consider a few _pending_ issues (pictures, etc.)
